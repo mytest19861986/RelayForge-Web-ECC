@@ -1,0 +1,51 @@
+# Local backups and temporary artifacts
+.manifest-backups/
+*.bak
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# ECC local runtime, memory, and installation state (keep local)
+.ecc/
+.agents/ecc-install-state.json
+.agents/agents/
+.agents/skills/
+.agents/workflows/
+.agents/agents.json
+.agents/skills.json
+.agents/rules/*
+!.agents/rules/project-engineering.md
+
+# Local secrets, credentials, and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.crt
+*credentials*.json
+*secret*.json
+.npmrc
+.pypirc
+
+# Browser session data and automation profiles
+.playwright/
+playwright-report/
+test-results/
+browser-profile/
+user-data-dir/
+*.cookies
+cookies.json
+storageState.json
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
